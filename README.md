@@ -21,6 +21,8 @@ A curated collection of open source fintech libraries and resources. This is not
 - [finance](https://github.com/marksweston/finance) - a library for financial calculations in Ruby
 - [node-sales-tax](https://github.com/valeriansaliou/node-sales-tax) - international sales tax calculator for Node
 - [py1040](https://github.com/b-k/py1040) - a U.S. personal income tax calculator
+- [state-corporate-tax](https://github.com/LedgerCurve/state-corporate-tax) - 2026 U.S. state corporate income tax brackets for all 50 states and DC as JSON, with a JavaScript calculator for combined state and federal tax
+- [uk-take-home-pay](https://github.com/LedgerCurve/uk-take-home-pay) - a UK take-home pay calculator in JavaScript (income tax incl. Scotland, National Insurance, student loan, pension)
 
 ## Charts
 - [amCharts](https://github.com/amcharts/amcharts4) - a simple and flexible drop-in data visualization solution
